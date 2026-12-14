@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a36">
+  <meta name="description" content="BILIM.ALL — платформа подготовки к ЕНТ, IELTS и SAT.">
+  <title>BILIM.ALL — Учись. Расти. Поступай.</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">B</span><span>BILIM<span class="accent">.ALL</span></span></a>
+    <nav class="nav">
+      <a href="#courses" data-i18n="navCourses">Курсы</a>
+      <a href="#how" data-i18n="navHow">Как учиться</a>
+      <a href="#about" data-i18n="navAbout">О платформе</a>
+    </nav>
+    <div class="top-actions">
+      <select id="language" aria-label="Language">
+        <option value="ru">RU</option><option value="kk">KZ</option><option value="en">EN</option>
+      </select>
+      <a class="button button-small" href="#courses" data-i18n="start">Начать</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">ТВОЁ БУДУЩЕЕ НАЧИНАЕТСЯ ЗДЕСЬ</span></div>
+        <h1 data-i18n="heroTitle">Учись умнее.<br><span>Поступай увереннее.</span></h1>
+        <p data-i18n="heroText">Подготовка к ЕНТ, IELTS и SAT в одном месте. Уроки, практика и отслеживание прогресса — в удобном темпе.</p>
+        <div class="hero-buttons">
+          <a class="button" href="#courses" data-i18n="chooseCourse">Выбрать направление <span>↗</span></a>
+          <a class="text-link" href="#how" data-i18n="learnMore">Как это работает</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>11+</strong><small data-i18n="stat1">направлений</small></div>
+          <div><strong>3</strong><small data-i18n="stat2">языка интерфейса</small></div>
+          <div><strong>24/7</strong><small data-i18n="stat3">доступ к обучению</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Образовательная иллюстрация">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glass-card main-card">
+          <div class="card-top"><span class="mini-logo">B.</span><span class="live"><i></i> YOUR LEARNING SPACE</span></div>
+          <div class="progress-label"><span data-i18n="weeklyGoal">Недельная цель</span><b>72%</b></div>
+          <div class="progress"><span style="width:72%"></span></div>
+          <div class="subject-row"><span class="subject-icon purple">∑</span><div><b data-i18n="math">Математика</b><small data-i18n="lessonsDone">8 уроков пройдено</small></div><strong>08/12</strong></div>
+          <div class="subject-row"><span class="subject-icon blue">A</span><div><b>IELTS English</b><small data-i18n="practiceDone">Практика выполнена</small></div><strong>6.5</strong></div>
+          <div class="subject-row"><span class="subject-icon orange">★</span><div><b>SAT</b><small data-i18n="newTopic">Новая тема доступна</small></div><strong>+1</strong></div>
+        </div>
+        <div class="floating-note note-one">✦ <span data-i18n="focus">Фокус на результате</span></div>
+        <div class="floating-note note-two">🎯  Your next goal</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span data-i18n="strip">ОДНА ПЛАТФОРМА — МНОГО ВОЗМОЖНОСТЕЙ</span>
+      <div><b>ҰБТ / ЕНТ</b><b>IELTS</b><b>SAT</b><b>LANGUAGES</b></div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="section-heading">
+        <div><div class="eyebrow" data-i18n="catalogEyebrow">ВЫБЕРИ СВОЙ ПУТЬ</div><h2 data-i18n="catalogTitle">Направления обучения</h2></div>
+        <p data-i18n="catalogText">Начни с нужного экзамена или предмета. Открывай уроки и тренируйся в удобном темпе.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all" data-i18n="all">Все</button>
+        <button class="filter" data-filter="ent">ЕНТ</button>
+        <button class="filter" data-filter="international" data-i18n="international">Международные</button>
+        <button class="filter" data-filter="language" data-i18n="languages">Языки</button>
+      </div>
+      <div class="course-grid" id="courseGrid"></div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-heading">
+        <div><div class="eyebrow" data-i18n="simple">ПРОСТО И ПОНЯТНО</div><h2 data-i18n="howTitle">Твой план — твой прогресс</h2></div>
+      </div>
+      <div class="steps">
+        <article><span>01</span><div class="step-icon">⌕</div><h3 data-i18n="step1Title">Выбери направление</h3><p data-i18n="step1Text">Найди экзамен или предмет, который хочешь освоить.</p></article>
+        <article><span>02</span><div class="step-icon">▶</div><h3 data-i18n="step2Title">Смотри уроки</h3><p data-i18n="step2Text">Изучай темы и переходи к дополнительным материалам.</p></article>
+        <article><span>03</span><div class="step-icon">✓</div><h3 data-i18n="step3Title">Проверяй знания</h3><p data-i18n="step3Text">Решай короткие задания и отмечай пройденные уроки.</p></article>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="about">
+      <div class="quiz-copy"><div class="eyebrow" data-i18n="quickCheck">БЫСТРАЯ ПРАКТИКА</div><h2 data-i18n="quizTitle">Проверь себя прямо сейчас</h2><p data-i18n="quizText">Попробуй короткий вопрос и посмотри, как работает практика на платформе.</p></div>
+      <div class="quiz-card">
+        <div class="quiz-meta"><span data-i18n="sampleQuestion">ПРИМЕР ВОПРОСА</span><span>01 / 01</span></div>
+        <h3 data-i18n="question">Сколько будет 15 × 4?</h3>
+        <div class="answers" id="answers">
+          <button data-answer="45">45</button><button data-answer="60">60</button><button data-answer="75">75</button>
+        </div>
+        <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">B</span><span>BILIM<span class="accent">.ALL</span></span></a><p data-i18n="footer">Учись. Расти. Поступай.</p><small>© 2026 BILIM.ALL</small></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
